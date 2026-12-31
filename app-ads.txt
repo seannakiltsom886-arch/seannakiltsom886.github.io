@@ -1,5 +1,6 @@
 google.com, pub-3087148369727838, DIRECT, f08c47fec0942fa0
 google.com, pub-3087148369727838, DIRECT, f08c47fec0942fa0
+facebook.com, 1748308053086106, RESELLER, c3e20eee3f780d68
 
 inmobi.com, 71af7a3ada3946cc813df1e70f64650d, DIRECT, 83e75a7ae333ca9d
 mintegral.com, 10003, RESELLER
